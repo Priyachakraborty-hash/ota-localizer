@@ -4,8 +4,7 @@ from datetime import datetime
 
 logger = logging.getLogger(__name__)
 DB_PATH = "ota_localizer.db"
-
-
+//DB functions
 def init_db():
     conn = sqlite3.connect(DB_PATH)
     c = conn.cursor()
